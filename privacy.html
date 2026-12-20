@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoveLark — Privacy Policy</title>
+  <meta name="description" content="MoveLark Privacy Policy — 100% on-device fitness, sleep, and readiness companion. Read-only Apple Health, zero accounts, zero servers, zero tracking.">
+  <link rel="canonical" href="https://howeey.github.io/movelark-site/privacy.html">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <noscript>
+    <style>
+      .lang-bar { display: none; }
+      [data-lang-panel] { display: block !important; margin-bottom: 40px; padding-bottom: 28px; border-bottom: 1px solid rgba(16, 43, 37, 0.14); }
+    </style>
+  </noscript>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap-doc topbar">
+      <a class="brand" data-nav-page="index.html" href="index.html">
+        <img src="assets/app-icon.png" alt="MoveLark" width="34" height="34">
+        <span>MoveLark</span>
+      </a>
+      <nav class="nav-links" aria-label="Site navigation">
+        <a data-nav-page="index.html" data-label-en="Overview" data-label-zh="产品介绍" href="index.html">Overview</a>
+        <a data-nav-page="privacy.html" data-label-en="Privacy" data-label-zh="隐私政策" href="privacy.html" aria-current="page">Privacy</a>
+        <a data-nav-page="terms.html" data-label-en="Terms" data-label-zh="使用条款" href="terms.html">Terms</a>
+        <a data-nav-page="support.html" data-label-en="Support" data-label-zh="帮助支持" href="support.html">Support</a>
+      </nav>
+      <div class="lang-bar" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-set-lang="zh-Hans" aria-pressed="false">简体中文</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap-doc doc-main">
+    <!-- ==================== ENGLISH ==================== -->
+    <main data-lang-panel="en" class="active">
+      <section class="hero-card">
+        <span class="badge">100% On-Device Privacy · Data Not Collected</span>
+        <h1>MoveLark Privacy Policy</h1>
+        <p class="meta">Effective &amp; Last Updated: December 20, 2026 · https://howeey.github.io/movelark-site/privacy.html</p>
+        <p><strong>Your health and workout records belong solely to you.</strong> MoveLark runs 100% locally on your iPhone with no user accounts, no cloud servers of our own, and no data collection. Below is a plain-language summary of what MoveLark accesses and where it lives.</p>
+      </section>
+
+      <section class="section-card">
+        <h2>1. Apple Health Data: Strictly Read-Only &amp; Zero Uploads</h2>
+        <p>Only after you explicitly authorize selected groups in iOS does MoveLark read Apple Health records on-device: Activity &amp; Workouts (steps, active and resting energy, 86 workout types, VO₂ max, swimming strokes, workout effort), Body Measurements (weight, body fat percentage, lean body mass, BMI), Workout Heart Rate (heart rate samples and 1-minute heart rate recovery), Resting Heart Rate, Heart Rate Variability (HRV), and Sleep Analysis stages.</p>
+        <p>MoveLark <strong>never writes to, modifies, or deletes</strong> your Apple Health database, never transmits HealthKit data off your device, and never uses it for advertising or marketing.</p>
+      </section>
+
+      <section class="section-card">
+        <h2>2. Body Profile, Manual Logs, Workout Notes &amp; Offline JSON Backup</h2>
+        <p>Your personal Body Profile (age, height, optional sex, custom max heart rate), manual body measurements (weight, body fat, waist, hip, chest), workout notes, and app preferences stay solely inside local storage on your iPhone. They are never synced to Apple Health or any remote server.</p>
+        <p>Inside <strong>Me → Local data &amp; backup</strong>, you can export your local records (excluding Apple Health data) as an offline JSON file through the iOS Files picker and restore or merge them on a new iPhone whenever you choose.</p>
+      </section>
+
+      <section class="section-card">
+        <h2>3. Home &amp; Lock Screen Widgets: Local App Group &amp; Privacy Mode</h2>
+        <p>MoveLark shares lightweight display snapshots between the main app and its widget extension strictly on the same iPhone using Apple's local App Group container (<code>group.com.movelark.ios</code>), with zero network traffic.</p>
+        <p>Body fat percentage and circumference numbers are <strong>never written to widget snapshots</strong>. Turning on <strong>Widget Privacy Mode</strong> in <em>Me → Lark &amp; widgets</em> immediately hides all numerical values across Home and Lock Screen widgets.</p>
+      </section>
+
+      <section class="section-card">
+        <h2>4. Saving Workout Posters: Write-Only Photos Permission</h2>
+        <p>Only when you tap <strong>Save to Photos</strong> inside Workout Share Studio (for Compact Posters, Transparent stickers, or Full Summary long images) does MoveLark request iOS <strong>Add Photos Only</strong> (<code>.addOnly</code> / <code>NSPhotoLibraryAddUsageDescription</code>) access. MoveLark never reads, scans, or accesses your existing Photos library.</p>
+      </section>
+
+      <section class="section-card">
+        <h2>5. MoveLark Pro Purchases: Handled Directly by Apple (StoreKit 2)</h2>
+        <p>All MoveLark Pro yearly subscriptions and one-time Lifetime purchases are processed directly by Apple's App Store via StoreKit 2. We never receive or store your payment card, billing address, or Apple Account credentials—the app only verifies active entitlement locally on-device.</p>
+      </section>
+
+      <section class="section-card">
+        <h2>6. Zero Ads, Zero Analytics &amp; Zero Tracking</h2>
+        <p>MoveLark contains no advertisements, no third-party analytics SDKs, no crash-reporting trackers, and no external API calls. We do not track you across apps or websites, and we do not collect data from children or adults.</p>
+      </section>
+
+      <section class="section-card">
+        <h2>7. Revoking Access &amp; Deleting Local Data Anytime</h2>
+        <p>You can adjust or turn off any Apple Health read permission anytime under <strong>iPhone Settings → Health → Data Access &amp; Devices → MoveLark</strong>. You can also erase local manual logs inside <strong>Me → Local data &amp; backup</strong>, or uninstall MoveLark to permanently remove all locally stored app data.</p>
+      </section>
+
+      <div class="summary-quote">
+        In short: 100% of your Apple Health data, manual body logs, and workout notes stay privately on your iPhone and are never uploaded to any external server.
+      </div>
+
+      <section class="contact-card">
+        <h2>Contact Us</h2>
+        <p>Questions about this Privacy Policy or MoveLark (<a class="ext-link" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store</a>)? Please email <a class="ext-link" href="mailto:movelark@icloud.com">movelark@icloud.com</a>.</p>
+      </section>
+    </main>
+
+    <!-- ==================== 简体中文 ==================== -->
+    <main data-lang-panel="zh-Hans">
+      <section class="hero-card">
+        <span class="badge">100% 本机隐私保护 · 不收集数据</span>
+        <h1>MoveLark 隐私政策</h1>
+        <p class="meta">生效与最后更新日期：2026 年 12 月 20 日 · https://howeey.github.io/movelark-site/privacy.html</p>
+        <p><strong>你的运动、睡眠与身体记录，只属于你。</strong>MoveLark 是一款 100% 纯本地运行的 iOS 应用：无需注册账号，没有自有业务服务器，也不收集任何个人数据。下面用清晰直白的方式说明应用会接触哪些数据及它们的存放位置。</p>
+      </section>
+
+      <section class="section-card">
+        <h2>1. 苹果健康（Apple Health）：严格只读、零上传</h2>
+        <p>仅在你明确授权对应分组后，MoveLark 才会在你的 iPhone 本地读取所选苹果健康数据：活动与运动（步数、活动与静息消耗、86 种运动、最大摄氧量 VO₂ max、游泳划水与训练负荷）、身体测量（体重、体脂率、去脂体重、BMI）、运动心率与 1 分钟心率恢复、静息心率、心率变异性（HRV）以及睡眠分析分期。</p>
+        <p>MoveLark <strong>绝不向苹果健康写入、修改或删除</strong>任何记录，绝不将 HealthKit 数据传出手机，也绝不将其用于广告或营销用途。</p>
+      </section>
+
+      <section class="section-card">
+        <h2>2. 个人身体档案、手记与离线 JSON 备份</h2>
+        <p>你在应用内填写的身体档案（年龄、身高、可选性别、自定最大心率）、手动身体测量（体重、体脂、腰/臀/胸围）、运动手记与外观偏好，均仅保存在这台 iPhone 本地，不会同步到苹果健康，也不会上传任何远程服务器。</p>
+        <p>你可随时在<strong>「我的」→「本机数据与备份」</strong>中将本机记录（不含苹果健康原始数据）导出为离线 JSON 文件，换机时自行选择合并或覆盖恢复。</p>
+      </section>
+
+      <section class="section-card">
+        <h2>3. 桌面与锁屏小组件：本机 App Group 与隐私模式</h2>
+        <p>主应用与 6 款小组件仅通过 iOS 本机共享容器（<code>group.com.movelark.ios</code>）在同一台 iPhone 内离线传递展示快照，全程不经过网络。</p>
+        <p>体脂率与围度数值<strong>严禁写入小组件快照</strong>。在<strong>「我的」→「图鉴与小组件」</strong>中开启「小组件隐私模式」后，可一键隐藏桌面与锁屏小组件上的全部具体数值。</p>
+      </section>
+
+      <section class="section-card">
+        <h2>4. 保存运动海报：仅申请相册写入权限（.addOnly）</h2>
+        <p>仅当你在运动详情页主动点击<strong>「保存到相册」</strong>保存生成的精简海报、透明水印贴纸或完整长图时，MoveLark 才会申请系统的<strong>仅添加照片</strong>权限（<code>NSPhotoLibraryAddUsageDescription</code>）。我们绝不读取、浏览或扫描你相册中的任何已有照片。</p>
+      </section>
+
+      <section class="section-card">
+        <h2>5. 会员购买：由 Apple StoreKit 2 直接处理</h2>
+        <p>可选的 MoveLark Pro 年订阅与终身买断均完全通过 Apple 原生 StoreKit 2 结算与校验。开发者拿不到也无法存储你的银行卡号、账单地址或 Apple 账户密码，应用仅在设备本地确认会员权益是否生效。</p>
+      </section>
+
+      <section class="section-card">
+        <h2>6. 零广告、零统计 SDK、零追踪</h2>
+        <p>MoveLark 不包含任何广告、第三方数据分析 SDK、崩溃追踪上报或自建外部网络请求。我们不会跨应用或跨网站追踪你，也不会向儿童或成年人收集任何个人数据。</p>
+      </section>
+
+      <section class="section-card">
+        <h2>7. 随时撤权与彻底删除本机数据</h2>
+        <p>你可随时前往 <strong>iPhone「设置」→「健康」→「数据访问权限与设备」→「MoveLark」</strong>调整或关闭任意单项健康读取权限；也可在应用内<strong>「我的」→「本机数据与备份」</strong>清空本机记录，或直接卸载 MoveLark 彻底清除本机全部应用数据。</p>
+      </section>
+
+      <div class="summary-quote">
+        简单来说：你的苹果健康记录、手动身体测量与运动手记 100% 留在你自己的 iPhone 本地，我们绝不上传至任何外部服务器。
+      </div>
+
+      <section class="contact-card">
+        <h2>联系我们</h2>
+        <p>如对本隐私政策或 MoveLark（<a class="ext-link" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store 主页</a>）有任何疑问，请发邮件至 <a class="ext-link" href="mailto:movelark@icloud.com">movelark@icloud.com</a>。</p>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap-doc footer-inner">
+      <span>© 2026 MoveLark · Yuanhao Wu · <a href="mailto:movelark@icloud.com">movelark@icloud.com</a></span>
+      <div class="footer-links">
+        <a data-nav-page="index.html" data-label-en="Overview" data-label-zh="产品介绍" href="index.html">Overview</a>
+        <a data-nav-page="terms.html" data-label-en="Terms of Use" data-label-zh="使用条款" href="terms.html">Terms of Use</a>
+        <a data-nav-page="support.html" data-label-en="Support &amp; FAQ" data-label-zh="技术支持" href="support.html">Support &amp; FAQ</a>
+        <a href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var titles = {
+        "en": "MoveLark — Privacy Policy",
+        "zh-Hans": "MoveLark — 隐私政策"
+      };
+      function matchLocale(raw) {
+        if (!raw) return null;
+        var s = String(raw).trim().replace(/_/g, "-").toLowerCase();
+        if (s.indexOf("zh") === 0 || s === "hans") return "zh-Hans";
+        if (s.indexOf("en") === 0) return "en";
+        return null;
+      }
+      function detectInitialLang() {
+        try {
+          var q = matchLocale(new URLSearchParams(window.location.search).get("lang"));
+          if (q) return q;
+        } catch (e) {}
+        var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
+        return matchLocale(list[0]) || "en";
+      }
+      function applyLang(lang, updateUrl) {
+        var target = titles[lang] ? lang : "en";
+        document.documentElement.lang = target;
+        document.title = titles[target];
+        var panels = document.querySelectorAll("[data-lang-panel]");
+        for (var i = 0; i < panels.length; i++) {
+          panels[i].classList.toggle("active", panels[i].getAttribute("data-lang-panel") === target);
+        }
+        var btns = document.querySelectorAll("[data-set-lang]");
+        for (var j = 0; j < btns.length; j++) {
+          btns[j].setAttribute("aria-pressed", btns[j].getAttribute("data-set-lang") === target ? "true" : "false");
+        }
+        var links = document.querySelectorAll("[data-nav-page]");
+        for (var m = 0; m < links.length; m++) {
+          var page = links[m].getAttribute("data-nav-page");
+          links[m].setAttribute("href", page + "?lang=" + encodeURIComponent(target));
+          var lbl = target === "zh-Hans" ? links[m].getAttribute("data-label-zh") : links[m].getAttribute("data-label-en");
+          if (lbl) links[m].textContent = lbl;
+        }
+        if (updateUrl && window.history && window.history.replaceState) {
+          try {
+            var u = new URL(window.location.href);
+            u.searchParams.set("lang", target);
+            window.history.replaceState(null, "", u.toString());
+          } catch (e) {}
+        }
+      }
+      var buttons = document.querySelectorAll("[data-set-lang]");
+      for (var k = 0; k < buttons.length; k++) {
+        buttons[k].addEventListener("click", function () { applyLang(this.getAttribute("data-set-lang"), true); });
+      }
+      applyLang(detectInitialLang(), false);
+    })();
+  </script>
+</body>
+</html>
