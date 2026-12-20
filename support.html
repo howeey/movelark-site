@@ -24,14 +24,17 @@
         <span>MoveLark</span>
       </a>
       <nav class="nav-links" aria-label="Site navigation">
-        <a data-nav-page="index.html" data-label-en="Overview" data-label-zh="产品介绍" href="index.html">Overview</a>
-        <a data-nav-page="privacy.html" data-label-en="Privacy" data-label-zh="隐私政策" href="privacy.html">Privacy</a>
-        <a data-nav-page="terms.html" data-label-en="Terms" data-label-zh="使用条款" href="terms.html">Terms</a>
-        <a data-nav-page="support.html" data-label-en="Support" data-label-zh="帮助支持" href="support.html" aria-current="page">Support</a>
+        <a data-nav-page="index.html" data-l-en="Overview" data-l-zh-hans="产品介绍" data-l-zh-hant="產品介紹" data-l-ja="概要" data-l-ko="소개" href="index.html">Overview</a>
+        <a data-nav-page="privacy.html" data-l-en="Privacy" data-l-zh-hans="隐私政策" data-l-zh-hant="隱私權政策" data-l-ja="プライバシー" data-l-ko="개인정보" href="privacy.html">Privacy</a>
+        <a data-nav-page="terms.html" data-l-en="Terms" data-l-zh-hans="使用条款" data-l-zh-hant="使用條款" data-l-ja="利用規約" data-l-ko="이용약관" href="terms.html">Terms</a>
+        <a data-nav-page="support.html" data-l-en="Support" data-l-zh-hans="帮助支持" data-l-zh-hant="技術支援" data-l-ja="サポート" data-l-ko="고객지원" href="support.html" aria-current="page">Support</a>
       </nav>
       <div class="lang-bar" role="group" aria-label="Language selector">
-        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">English</button>
         <button type="button" class="lang-btn" data-set-lang="zh-Hans" aria-pressed="false">简体中文</button>
+        <button type="button" class="lang-btn" data-set-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+        <button type="button" class="lang-btn" data-set-lang="ja" aria-pressed="false">日本語</button>
+        <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="false">한국어</button>
       </div>
     </div>
   </header>
@@ -46,34 +49,28 @@
         <a class="mail-pill" href="mailto:movelark@icloud.com">Email Support: movelark@icloud.com</a>
         <p style="margin-top:14px;"><a class="ext-link" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">View MoveLark on the App Store →</a></p>
       </section>
-
       <section class="section-card">
         <h2>1. How do I sync Apple Health and Apple Watch data?</h2>
         <p>First check the iOS Health app to make sure your Apple Watch or smart scale has synced recent workouts, sleep, HRV, or body measurements. Then open <strong>iPhone Settings → Health → Data Access &amp; Devices → MoveLark</strong> and verify that the read switches for the categories you want are enabled. Return to MoveLark (or tap <strong>Me → Apple Health</strong>) to refresh immediately. Because Apple Health protects read privacy, apps cannot distinguish "denied" from "no records" on their own.</p>
       </section>
-
       <section class="section-card">
         <h2>2. Can I use MoveLark without an Apple Watch?</h2>
         <p>Yes. MoveLark reads steps, workouts, sleep, and body measurements recorded by your iPhone or any compatible scale or tracker synced to Apple Health. You can also skip Health permissions during onboarding, manually log Weight, Body Fat %, and Waist/Hip/Chest measurements privately on-device under <strong>Me → Body log → + Add</strong>, and set up <strong>Me → Body profile &amp; HR zones</strong> for automatic BMR and 5 Heart Rate Zones.</p>
       </section>
-
       <section class="section-card">
         <h2>3. How do I add the 6 Home &amp; Lock Screen widgets and enable Privacy Mode?</h2>
         <p>Touch and hold an empty area on your iPhone Home Screen or Lock Screen, tap <strong>Edit → Add Widget</strong>, and search for <strong>MoveLark</strong>. You can choose from 6 native widgets: Companion, Readiness, Weight Trend, Weekly Workouts, Heart Metrics (Resting HR + HRV), and Lock Screen Progress.</p>
         <p>Body fat percentage and circumferences never appear on widgets. To hide all remaining numbers on Home and Lock Screen widgets, open <strong>Me → Lark &amp; widgets</strong> and turn on <strong>Widget privacy mode</strong>.</p>
       </section>
-
       <section class="section-card">
         <h2>4. How do offline JSON backups and device transfers work?</h2>
         <p>MoveLark has no cloud account by design. Before replacing or wiping your iPhone, open <strong>Me → Local data &amp; backup</strong> and export an offline JSON backup to Files, iCloud Drive, or AirDrop it to your new iPhone. On the new device, choose Import (<strong>Merge</strong> or <strong>Replace</strong>) to restore manual body measurements, workout notes, custom heart rate zones, and your Body Profile. Your Apple Health history transfers automatically via Apple's own Health sync.</p>
       </section>
-
       <section class="section-card">
         <h2>5. Subscriptions, 7-Day Free Trial, Restoring Purchases &amp; Lifetime Upgrade</h2>
         <p><strong>MoveLark Pro Yearly</strong> ($19.99 USD/year, eligible new users receive a 7-day free trial) is an auto-renewable subscription billed to your Apple Account unless auto-renew is turned off at least 24 hours before the current period ends under <strong>iPhone Settings → Apple Account → Subscriptions</strong> (or via <strong>Me → MoveLark Pro → Manage subscriptions</strong>).</p>
         <p><strong>MoveLark Pro Lifetime</strong> ($49.99 USD) is a one-time purchase that never auto-renews; if you already have an active Yearly subscription, please cancel the Yearly plan in iOS Subscriptions after upgrading to Lifetime. Both plans support Family Sharing. When switching iPhones with the same Apple Account, tap <strong>Me → MoveLark Pro → Restore purchases</strong>. Standard Apple Terms apply: <a class="ext-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple Standard EULA</a>.</p>
       </section>
-
       <section class="disclaimer-card">
         <h2>6. Wellness Reference &amp; Non-Medical Disclaimer</h2>
         <p>Daily readiness guidance, sleep stage summaries, workout recaps, estimated BMR, and heart rate zones in MoveLark are provided solely for personal fitness and everyday wellness reference. They do not constitute medical advice, diagnosis, or treatment. Please consult a qualified healthcare professional if you experience persistent fatigue, sleep problems, or any health concern.</p>
@@ -89,37 +86,142 @@
         <a class="mail-pill" href="mailto:movelark@icloud.com">联系邮箱：movelark@icloud.com</a>
         <p style="margin-top:14px;"><a class="ext-link" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">在 App Store 查看 MoveLark →</a></p>
       </section>
-
       <section class="section-card">
         <h2>1. 如何同步 Apple 健康与 Apple Watch 数据？</h2>
         <p>请先打开系统自带的「健康」App，确认 Apple Watch 或体脂秤已把最新运动、睡眠、HRV 或体重同步进来。随后前往 <strong>iPhone「设置」→「健康」→「数据访问权限与设备」→「MoveLark」</strong>，确认已开启对应项目的读取开关。切回 MoveLark（或进入<strong>「我的」→「苹果健康」</strong>）即可即时刷新。由于 iOS 隐私保护不会向应用暴露“未授权”与“暂无记录”的区别，在系统设置中开启开关是首要排查步骤。</p>
       </section>
-
       <section class="section-card">
         <h2>2. 没有 Apple Watch 可以使用 MoveLark 吗？</h2>
         <p>完全可以。MoveLark 可读取 iPhone 自带步数及任何同步至苹果健康的体脂秤或设备数据；你也可以在首次引导时跳过健康授权，直接在<strong>「我的」→「身体记录」→「+ 记录」</strong>于本机手动录入体重、体脂率与腰/臀/胸围，并在<strong>「我的」→「身体档案与心率区间」</strong>自动计算基础代谢与 5 区心率。</p>
       </section>
-
       <section class="section-card">
         <h2>3. 如何添加 6 款桌面/锁屏小组件与开启隐私模式？</h2>
         <p>长按 iPhone 桌面空白处或锁屏界面，点击<strong>「编辑」→「添加小组件」</strong>并搜索 <strong>MoveLark</strong> 即可添加：小云雀陪伴、今日状态、体重趋势、本周运动、心率指标（静息心率 + HRV）以及锁屏进度共 6 款原生小组件。</p>
         <p>小组件始终绝不显示体脂率与围度数值。如需隐藏桌面与锁屏上的全部具体数字，前往<strong>「我的」→「图鉴与小组件」</strong>开启<strong>「小组件隐私模式」</strong>即可一键遮蔽。</p>
       </section>
-
       <section class="section-card">
         <h2>4. 离线 JSON 备份与换机恢复怎么操作？</h2>
         <p>MoveLark 坚持无自建账号与无云端上传。换机或抹除手机前，请前往<strong>「我的」→「本机数据与备份」</strong>导出离线 JSON 备份文件到系统「文件」、iCloud 云盘或隔空投送至新 iPhone；在新机同一页面选择导入（支持<strong>合并</strong>或<strong>覆盖</strong>），即可完整找回手动身体记录、运动手记、自定心率区间与身体档案。苹果健康历史会随 Apple 自身的健康同步自动迁移。</p>
       </section>
-
       <section class="section-card">
         <h2>5. 订阅管理、7 天试用、恢复购买与终身买断升级</h2>
         <p><strong>MoveLark Pro 年订阅</strong>（美元基准价 $19.99/年，符合资格的新用户含 7 天免费试用）为自动续期订阅。除非在当前周期结束前至少 24 小时于 <strong>iPhone「设置」→「Apple 账户」→「订阅」</strong>（或应用内<strong>「我的」→「MoveLark Pro」→「管理订阅」</strong>）关闭自动续费，否则到期将自动按年续费。</p>
         <p><strong>MoveLark Pro 终身会员</strong>（美元基准价 $49.99）为一次性买断，无后续续费；若你当前已有生效中的年订阅，买断后请前往系统「管理订阅」取消原年订以免次年重复扣款。两项方案均支持家人共享。重装或换机使用同一 Apple 账户点击<strong>「恢复购买」</strong>即可恢复权益。适用协议：<a class="ext-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple 标准最终用户许可协议（EULA）</a>。</p>
       </section>
-
       <section class="disclaimer-card">
         <h2>6. 健康参考与非医疗免责声明</h2>
         <p>MoveLark 展示的今日身体状态建议、睡眠分期复盘、运动强度分析、基础代谢估算与 5 区心率仅面向个人日常健身与生活方式参考，不构成任何医疗建议、诊断或治疗依据。如有持续疲惫、睡眠困扰或身体不适，请及时咨询专业医生。</p>
+      </section>
+    </main>
+
+    <!-- ==================== 繁體中文 ==================== -->
+    <main data-lang-panel="zh-Hant">
+      <section class="hero-card">
+        <span class="badge">使用者支援與說明</span>
+        <h1>MoveLark 技術支援與常見問題</h1>
+        <p>若你在使用 Apple 健康同步、6 款桌面與鎖定畫面小工具、離線 JSON 備份或 MoveLark Pro 時遇到任何疑問，歡迎隨時來信（可附上 iPhone 機型、iOS 版本與「我的」頁底部的 MoveLark 版本號，無須附帶個人健康截圖）。</p>
+        <a class="mail-pill" href="mailto:movelark@icloud.com">聯絡信箱：movelark@icloud.com</a>
+        <p style="margin-top:14px;"><a class="ext-link" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">在 App Store 查看 MoveLark →</a></p>
+      </section>
+      <section class="section-card">
+        <h2>1. 如何同步 Apple 健康與 Apple Watch 資料？</h2>
+        <p>請先打開系統「健康」App，確認 Apple Watch 或體脂秤已同步最新運動、睡眠、HRV 或體重紀錄。接著前往 <strong>iPhone「設定」→「健康」→「資料取用與裝置」→「MoveLark」</strong>，確認所需項目的讀取開關皆已開啟，切回 MoveLark（或進入<strong>「我的」→「蘋果健康」</strong>）即可即時更新。</p>
+      </section>
+      <section class="section-card">
+        <h2>2. 沒有 Apple Watch 也可以使用 MoveLark 嗎？</h2>
+        <p>完全可以。MoveLark 可讀取 iPhone 內建步數及任何同步至 Apple 健康的體脂秤或裝置資料；也可於初次引導點「略過」，直接在<strong>「我的」→「身體紀錄」→「+ 紀錄」</strong>於本機手動輸入體重、體脂率與腰/臀/胸圍，並在<strong>「我的」→「身體檔案與心率區間」</strong>自動估算基礎代謝與 5 區心率。</p>
+      </section>
+      <section class="section-card">
+        <h2>3. 如何加入 6 款桌面/鎖定畫面小工具並開啟隱私模式？</h2>
+        <p>長按 iPhone 桌面空白處或鎖定畫面，點選<strong>「編輯」→「加入小工具」</strong>並搜尋 <strong>MoveLark</strong>，即可加入小雲雀陪伴、今日狀態、體重趨勢、本週運動、心率指標（靜息心率 + HRV）與鎖定畫面進度共 6 款原生小工具。</p>
+        <p>小工具始終絕不顯示體脂率與圍度數字；前往<strong>「我的」→「圖鑑與小工具」</strong>開啟<strong>「小工具隱私模式」</strong>可一鍵隱藏所有具體數值。</p>
+      </section>
+      <section class="section-card">
+        <h2>4. 離線 JSON 備份與換機還原怎麼操作？</h2>
+        <p>MoveLark 堅持無帳號與無雲端上傳。換機或清除手機前，請至<strong>「我的」→「本機資料與備份」</strong>匯出離線 JSON 備份檔並存至系統「檔案」、iCloud 雲碟或透過 AirDrop 傳到新手機；於新機選擇匯入（支援<strong>合併</strong>或<strong>覆蓋</strong>），即可完整還原手動身體紀錄、運動手記、自訂心率區間與身體檔案。</p>
+      </section>
+      <section class="section-card">
+        <h2>5. 訂閱管理、7 天試用、回復購買與終身買斷升級</h2>
+        <p><strong>MoveLark Pro 年訂閱</strong>（$19.99/年，新用戶享 7 天免費試用）為自動續期訂閱。除非於當期結束前至少 24 小時在 <strong>iPhone「設定」→「Apple 帳號」→「訂閱項目」</strong>關閉自動續訂，否則將自動按年續費。</p>
+        <p><strong>MoveLark Pro 終身會員</strong>（$49.99）為一次性買斷、不自動續費；若已有生效中的年訂閱，買斷後請手動取消原年訂。兩方案皆支援家人共享，換機登入同一 Apple 帳號點擊<strong>「回復購買」</strong>即可同步權益。適用條款：<a class="ext-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple 標準 EULA</a>。</p>
+      </section>
+      <section class="disclaimer-card">
+        <h2>6. 健康參考與非醫療免責聲明</h2>
+        <p>MoveLark 呈現的今日狀態建議、睡眠分期復盤、運動分析、基礎代謝與 5 區心率僅供日常健康參考，不構成任何醫療建議、診斷或治療。若有持續疲憊、睡眠問題或身體不適，請儘速諮詢專業醫師。</p>
+      </section>
+    </main>
+
+    <!-- ==================== 日本語 ==================== -->
+    <main data-lang-panel="ja">
+      <section class="hero-card">
+        <span class="badge">サポート・ヘルプセンター</span>
+        <h1>MoveLark サポート・よくある質問</h1>
+        <p>Apple ヘルスケア連携、6 種のウィジェット、オフライン JSON バックアップ、MoveLark Pro に関するご不明点があればいつでもメールでお問い合わせください（iPhone 機種名、iOS バージョン、「マイ」画面最下部の MoveLark バージョンを添えていただくとスムーズです）。</p>
+        <a class="mail-pill" href="mailto:movelark@icloud.com">お問い合わせ：movelark@icloud.com</a>
+        <p style="margin-top:14px;"><a class="ext-link" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store で MoveLark を見る →</a></p>
+      </section>
+      <section class="section-card">
+        <h2>1. Apple ヘルスケアや Apple Watch のデータを同期するには？</h2>
+        <p>まず純正「ヘルスケア」アプリに Apple Watch や体組成計の最新データが同期されているかご確認ください。そのうえで <strong>iPhone「設定」→「ヘルスケア」→「データアクセスとデバイス」→「MoveLark」</strong>を開き、表示したい項目の読み取り権限がオンになっているかご確認のうえ MoveLark へ戻ると即座に更新されます。</p>
+      </section>
+      <section class="section-card">
+        <h2>2. Apple Watch なしでも MoveLark を使えますか？</h2>
+        <p>はい。iPhone 本体の歩数やヘルスケア連携対応の体組成計などの記録を読み取れます。また、初回ガイドでスキップしても、<strong>「マイ」→「身体記録」→「+ 記録」</strong>から体重・体脂肪率・ウエスト／ヒップ／胸囲を端末内へ手動記録でき、身体プロフィールから推定 BMR と 5 心拍ゾーンも自動計算できます。</p>
+      </section>
+      <section class="section-card">
+        <h2>3. 6 種のウィジェット追加とプライバシーモードの使い方</h2>
+        <p>ホーム画面またはロック画面を長押しし、<strong>「編集」→「ウィジェットを追加」</strong>から <strong>MoveLark</strong> を検索して追加できます（ヒバリの相棒、今日の体調、体重推移、今週の運動、心拍指標、ロック画面進捗の 6 種）。</p>
+        <p>体脂肪率とボディサイズはウィジェットに表示されません。すべての数値を隠したい場合は、<strong>「マイ」→「ヒバリとウィジェット」</strong>で<strong>「プライバシーモード」</strong>をオンにしてください。</p>
+      </section>
+      <section class="section-card">
+        <h2>4. オフライン JSON バックアップと機種変更時の復元方法</h2>
+        <p>MoveLark には独自クラウドアカウントがありません。機種変更や初期化の前に<strong>「マイ」→「ローカルデータとバックアップ」</strong>から JSON ファイルを書き出し、ファイルアプリ・iCloud Drive・AirDrop 等で新しい iPhone へ移動してインポート（統合または上書き）すると、手動記録・運動メモ・カスタム心拍ゾーン・身体プロフィールを復元できます。</p>
+      </section>
+      <section class="section-card">
+        <h2>5. サブスクリプション管理・7 日間無料体験・復元・買い切りへの切替</h2>
+        <p><strong>MoveLark Pro 年間プラン</strong>（米国基準 $19.99/年、初回対象は 7 日間無料体験付き）は自動更新サブスクリプションです。期間終了の少なくとも 24 時間前までに <strong>iPhone「設定」→「Apple Account」→「サブスクリプション」</strong>から自動更新をオフにしない限り自動更新されます。</p>
+        <p><strong>MoveLark Pro 買い切りプラン</strong>（$49.99）は一度きりの購入です。年間プラン利用中に買い切りへ移行された場合は、iOS のサブスクリプション画面から年間プランを手動解約してください。いずれもファミリー共有対応で、機種変更時は<strong>「購入を復元」</strong>で同期できます。適用規約：<a class="ext-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple 標準 EULA</a>。</p>
+      </section>
+      <section class="disclaimer-card">
+        <h2>6. ウェルネス参考情報および医療免責事項</h2>
+        <p>MoveLark に表示される今日の体調目安、睡眠ステージ分析、運動振り返り、推定 BMR、心拍ゾーンは日常的なフィットネスと自己管理の参考情報であり、医療上の助言・診断・治療ではありません。体調不良や睡眠の悩みが続く場合は専門医にご相談ください。</p>
+      </section>
+    </main>
+
+    <!-- ==================== 한국어 ==================== -->
+    <main data-lang-panel="ko">
+      <section class="hero-card">
+        <span class="badge">고객지원 및 도움말</span>
+        <h1>MoveLark 고객지원 및 FAQ</h1>
+        <p>Apple 건강 연동, 6종 위젯, 오프라인 JSON 백업, MoveLark Pro 이용 중 궁금한 점이 있으면 언제든 메일로 문의해 주세요(iPhone 모델명, iOS 버전, '내 정보' 탭 하단의 MoveLark 버전을 함께 적어주시면 더 빠르게 도와드릴 수 있어요).</p>
+        <a class="mail-pill" href="mailto:movelark@icloud.com">이메일 문의: movelark@icloud.com</a>
+        <p style="margin-top:14px;"><a class="ext-link" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store에서 MoveLark 보기 →</a></p>
+      </section>
+      <section class="section-card">
+        <h2>1. Apple 건강과 Apple Watch 데이터는 어떻게 연동하나요?</h2>
+        <p>먼저 iPhone 기본 '건강' 앱에 Apple Watch나 스마트 체중계의 최근 운동, 수면, HRV, 체중 기록이 동기화되어 있는지 확인해 주세요. 그런 다음 <strong>iPhone '설정' → '건강' → '데이터 접근 및 기기' → 'MoveLark'</strong>에서 원하는 항목의 읽기 권한이 켜져 있는지 확인하고 MoveLark로 돌아오면 즉시 새로고침돼요.</p>
+      </section>
+      <section class="section-card">
+        <h2>2. Apple Watch 없이도 MoveLark를 사용할 수 있나요?</h2>
+        <p>네, 물론이에요. iPhone이 기록한 걸음 수와 Apple 건강에 연동되는 체중계·기기 데이터를 불러올 수 있으며, 첫 화면에서 건강 권한을 건너뛰더라도 <strong>'내 정보 → 신체 기록 → + 기록'</strong>에서 체중·체지방률·허리/엉덩이/가슴 둘레를 기기 내에 직접 기록하고 신체 프로필로 BMR과 5단계 심박 구간을 자동 계산할 수 있어요.</p>
+      </section>
+      <section class="section-card">
+        <h2>3. 6종 홈·잠금 화면 위젯 추가와 프라이버시 모드 설정 방법</h2>
+        <p>홈 화면이나 잠금 화면의 빈 곳을 길게 누른 뒤 <strong>'편집' → '위젯 추가'</strong>에서 <strong>MoveLark</strong>를 검색해 종달새 동반자, 오늘의 컨디션, 체중 추세, 주간 운동, 심박 지표, 잠금 화면 진행률 등 6종 네이티브 위젯을 추가할 수 있어요.</p>
+        <p>체지방률과 둘레 수치는 위젯에 절대 표시되지 않으며, <strong>'내 정보 → 종달새와 위젯'</strong>에서 <strong>'위젯 프라이버시 모드'</strong>를 켜면 모든 숫자를 한 번에 숨길 수 있어요.</p>
+      </section>
+      <section class="section-card">
+        <h2>4. 오프라인 JSON 백업과 기기 변경 복원은 어떻게 하나요?</h2>
+        <p>MoveLark는 클라우드 계정이 없는 구조예요. 기기를 교체하거나 초기화하기 전에 <strong>'내 정보 → 로컬 데이터 및 백업'</strong>에서 오프라인 JSON 파일을 파일 앱, iCloud Drive 또는 AirDrop으로 새 iPhone에 옮긴 뒤 가져오기(<strong>병합</strong> 또는 <strong>덮어쓰기</strong>)를 선택하면 수동 신체 기록, 운동 메모, 심박 구간, 신체 프로필을 그대로 복원할 수 있어요.</p>
+      </section>
+      <section class="section-card">
+        <h2>5. 구독 관리, 7일 무료 체험, 구매 복원 및 평생 이용권 전환</h2>
+        <p><strong>MoveLark Pro 연간 구독</strong>($19.99/년, 첫 체험 대상 7일 무료 체험 포함)은 자동 갱신 구독이에요. 현재 기간 종료 최소 24시간 전에 <strong>iPhone '설정' → 'Apple 계정' → '구독'</strong>에서 자동 갱신을 끄지 않으면 매년 자동 갱신돼요.</p>
+        <p><strong>MoveLark Pro 평생 이용권</strong>($49.99)은 1회 결제로 자동 갱신되지 않아요. 기존 연간 구독을 이용 중이었다면 평생 이용권 구매 후 iOS 구독 관리에서 연간 구독을 직접 해지해 주세요. 두 플랜 모두 가족 공유를 지원하며 기기 변경 시 <strong>'구매 복원'</strong>으로 복구할 수 있어요. 적용 약관: <a class="ext-link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener noreferrer">Apple 표준 EULA</a>.</p>
+      </section>
+      <section class="disclaimer-card">
+        <h2>6. 웰니스 참고 및 비의료 면책 고지</h2>
+        <p>MoveLark가 제공하는 오늘의 컨디션, 수면 단계 요약, 운동 분석, 추정 BMR 및 심박 구간은 개인 피트니스와 일상 웰니스 참고용이며 의학적 조언, 진단 또는 치료를 대체하지 않아요. 지속적인 피로, 수면 문제 또는 건강 이상이 있다면 전문 의료진과 상담해 주세요.</p>
       </section>
     </main>
   </div>
@@ -128,9 +230,9 @@
     <div class="wrap-doc footer-inner">
       <span>© 2026 MoveLark · Yuanhao Wu · <a href="mailto:movelark@icloud.com">movelark@icloud.com</a></span>
       <div class="footer-links">
-        <a data-nav-page="index.html" data-label-en="Overview" data-label-zh="产品介绍" href="index.html">Overview</a>
-        <a data-nav-page="privacy.html" data-label-en="Privacy Policy" data-label-zh="隐私政策" href="privacy.html">Privacy Policy</a>
-        <a data-nav-page="terms.html" data-label-en="Terms of Use" data-label-zh="使用条款" href="terms.html">Terms of Use</a>
+        <a data-nav-page="index.html" data-l-en="Overview" data-l-zh-hans="产品介绍" data-l-zh-hant="產品介紹" data-l-ja="概要" data-l-ko="소개" href="index.html">Overview</a>
+        <a data-nav-page="privacy.html" data-l-en="Privacy Policy" data-l-zh-hans="隐私政策" data-l-zh-hant="隱私權政策" data-l-ja="プライバシーポリシー" data-l-ko="개인정보 처리방침" href="privacy.html">Privacy Policy</a>
+        <a data-nav-page="terms.html" data-l-en="Terms of Use" data-l-zh-hans="使用条款" data-l-zh-hant="使用條款" data-l-ja="利用規約" data-l-ko="이용약관" href="terms.html">Terms of Use</a>
         <a href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store</a>
       </div>
     </div>
@@ -140,12 +242,30 @@
     (function () {
       var titles = {
         "en": "MoveLark — Support & FAQ",
-        "zh-Hans": "MoveLark — 技术支持与常见问题"
+        "zh-Hans": "MoveLark — 技术支持与常见问题",
+        "zh-Hant": "MoveLark — 技術支援與常見問題",
+        "ja": "MoveLark — サポート・よくある質問",
+        "ko": "MoveLark — 고객지원 및 FAQ"
+      };
+      var labelAttrs = {
+        "en": "data-l-en",
+        "zh-Hans": "data-l-zh-hans",
+        "zh-Hant": "data-l-zh-hant",
+        "ja": "data-l-ja",
+        "ko": "data-l-ko"
       };
       function matchLocale(raw) {
         if (!raw) return null;
         var s = String(raw).trim().replace(/_/g, "-").toLowerCase();
-        if (s.indexOf("zh") === 0 || s === "hans") return "zh-Hans";
+        if (s === "zh-hans" || s === "hans") return "zh-Hans";
+        if (s === "zh-hant" || s === "hant") return "zh-Hant";
+        if (s.indexOf("zh") === 0) {
+          var p = s.split("-");
+          if (s.indexOf("hant") !== -1 || p.indexOf("tw") !== -1 || p.indexOf("hk") !== -1 || p.indexOf("mo") !== -1) return "zh-Hant";
+          return "zh-Hans";
+        }
+        if (s.indexOf("ja") === 0) return "ja";
+        if (s.indexOf("ko") === 0) return "ko";
         if (s.indexOf("en") === 0) return "en";
         return null;
       }
@@ -155,7 +275,11 @@
           if (q) return q;
         } catch (e) {}
         var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
-        return matchLocale(list[0]) || "en";
+        for (var i = 0; i < list.length; i++) {
+          var m = matchLocale(list[i]);
+          if (m) return m;
+        }
+        return "en";
       }
       function applyLang(lang, updateUrl) {
         var target = titles[lang] ? lang : "en";
@@ -170,10 +294,11 @@
           btns[j].setAttribute("aria-pressed", btns[j].getAttribute("data-set-lang") === target ? "true" : "false");
         }
         var links = document.querySelectorAll("[data-nav-page]");
+        var attr = labelAttrs[target];
         for (var m = 0; m < links.length; m++) {
           var page = links[m].getAttribute("data-nav-page");
           links[m].setAttribute("href", page + "?lang=" + encodeURIComponent(target));
-          var lbl = target === "zh-Hans" ? links[m].getAttribute("data-label-zh") : links[m].getAttribute("data-label-en");
+          var lbl = links[m].getAttribute(attr);
           if (lbl) links[m].textContent = lbl;
         }
         if (updateUrl && window.history && window.history.replaceState) {

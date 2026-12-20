@@ -24,13 +24,16 @@
         <span>MoveLark</span>
       </a>
       <nav class="nav-links" aria-label="Site navigation">
-        <a data-nav-page="privacy.html" data-label-en="Privacy" data-label-zh="隐私政策" href="privacy.html">Privacy</a>
-        <a data-nav-page="terms.html" data-label-en="Terms" data-label-zh="使用条款" href="terms.html">Terms</a>
-        <a data-nav-page="support.html" data-label-en="Support" data-label-zh="帮助支持" href="support.html">Support</a>
+        <a data-nav-page="privacy.html" data-l-en="Privacy" data-l-zh-hans="隐私政策" data-l-zh-hant="隱私權政策" data-l-ja="プライバシー" data-l-ko="개인정보" href="privacy.html">Privacy</a>
+        <a data-nav-page="terms.html" data-l-en="Terms" data-l-zh-hans="使用条款" data-l-zh-hant="使用條款" data-l-ja="利用規約" data-l-ko="이용약관" href="terms.html">Terms</a>
+        <a data-nav-page="support.html" data-l-en="Support" data-l-zh-hans="帮助支持" data-l-zh-hant="技術支援" data-l-ja="サポート" data-l-ko="고객지원" href="support.html">Support</a>
       </nav>
       <div class="lang-bar" role="group" aria-label="Language selector">
-        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">English</button>
         <button type="button" class="lang-btn" data-set-lang="zh-Hans" aria-pressed="false">简体中文</button>
+        <button type="button" class="lang-btn" data-set-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+        <button type="button" class="lang-btn" data-set-lang="ja" aria-pressed="false">日本語</button>
+        <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="false">한국어</button>
       </div>
     </div>
   </header>
@@ -59,18 +62,10 @@
     <section class="gallery-section" aria-label="App screenshots">
       <div class="wrap">
         <div class="gallery-grid">
-          <figure class="shot-card">
-            <img src="assets/shot-en-01.jpg" alt="MoveLark Today screen showing daily HRV readiness and Lark companion" width="540" height="1174" loading="eager">
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/shot-en-02.jpg" alt="MoveLark Sleep Detail showing 4-tier sleep stages and morning recap" width="540" height="1174" loading="eager">
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/shot-en-03.jpg" alt="MoveLark Workout Detail showing strength working-set surges and 5-zone heart rate curve" width="540" height="1174" loading="lazy">
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/shot-en-06.jpg" alt="MoveLark Me screen showing clean body baseline, workout notes, and local privacy controls" width="540" height="1174" loading="lazy">
-          </figure>
+          <figure class="shot-card"><img src="assets/shot-en-01.jpg" alt="MoveLark Today screen showing daily HRV readiness and Lark companion" width="540" height="1174" loading="eager"></figure>
+          <figure class="shot-card"><img src="assets/shot-en-02.jpg" alt="MoveLark Sleep Detail showing 4-tier sleep stages and morning recap" width="540" height="1174" loading="eager"></figure>
+          <figure class="shot-card"><img src="assets/shot-en-03.jpg" alt="MoveLark Workout Detail showing strength working-set surges and 5-zone heart rate curve" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-en-06.jpg" alt="MoveLark Me screen showing clean body baseline, workout notes, and local privacy controls" width="540" height="1174" loading="lazy"></figure>
         </div>
       </div>
     </section>
@@ -82,41 +77,12 @@
           <p>Every view answers what matters right now and hides metrics you do not log—no streaks, no guilt, and no noisy dashboards.</p>
         </div>
         <div class="grid-3">
-          <article class="feature-card">
-            <span class="card-tag">Daily Readiness</span>
-            <h3>Personal HRV &amp; Resting HR Baseline</h3>
-            <p>Compares today's HRV and resting heart rate against your own 28-day history (early estimate at 3 days, steadier at 14) to suggest Energized, Steady, A bit tired, or Rest day pacing.</p>
-          </article>
-
-          <article class="feature-card is-sleep">
-            <span class="card-tag">Sleep Stages</span>
-            <h3>4-Tier Timeline &amp; Morning Recap</h3>
-            <p>Explore interactive Deep, Core, REM, and Awake timelines, sleep efficiency or continuity, overnight HRV links, and multi-day regularity against a 7-hour reference line.</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="card-tag">86 Workouts · Share Studio</span>
-            <h3>Smart Recaps &amp; 5-Zone Heart Rate</h3>
-            <p>Detects strength working-set surges, breaks down swimming strokes and SWOLF laps, plots running/cycling pace bars and 1-min HR recovery, and exports Compact Posters or Full Summary long images.</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="card-tag">Long-Term Trends</span>
-            <h3>Body Profile, Units &amp; Offline Backup</h3>
-            <p>Follow weekly, monthly, yearly, and all-time trends across workouts, sleep, VO₂ max, weight, body fat, lean mass, BMI, and manual logs—with auto BMR, 5 HR zones, Metric/Imperial units, and offline JSON backup.</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="card-tag">10 Free Looks · 6 Widgets</span>
-            <h3>10-Tier Lark &amp; Native Widgets</h3>
-            <p>All 10 Lark looks and 7 sport scenes are free forever—pick a fixed look, turn on smooth 7-day median body-fat evolution (±0.2% hysteresis), or switch to Simple mode. Six Home and Lock Screen widgets include one-tap Privacy Mode.</p>
-          </article>
-
-          <article class="feature-card is-pro">
-            <span class="card-tag">Free Core · Optional MoveLark Pro</span>
-            <h3>Generous Free Tier, Fair Pro</h3>
-            <p>Core companionship, all 10 Lark looks, 3 themes, Simple mode, 6 widgets, Health reading, and offline backup stay free forever. Optional MoveLark Pro ($19.99/yr with 7-day trial, or $49.99 Lifetime, Family Sharing enabled) unlocks period comparisons and 4 extended themes.</p>
-          </article>
+          <article class="feature-card"><span class="card-tag">Daily Readiness</span><h3>Personal HRV &amp; Resting HR Baseline</h3><p>Compares today's HRV and resting heart rate against your own 28-day history (early estimate at 3 days, steadier at 14) to suggest Energized, Steady, A bit tired, or Rest day pacing.</p></article>
+          <article class="feature-card is-sleep"><span class="card-tag">Sleep Stages</span><h3>4-Tier Timeline &amp; Morning Recap</h3><p>Explore interactive Deep, Core, REM, and Awake timelines, sleep efficiency or continuity, overnight HRV links, and multi-day regularity against a 7-hour reference line.</p></article>
+          <article class="feature-card"><span class="card-tag">86 Workouts · Share Studio</span><h3>Smart Recaps &amp; 5-Zone Heart Rate</h3><p>Detects strength working-set surges, breaks down swimming strokes and SWOLF laps, plots running/cycling pace bars and 1-min HR recovery, and exports Compact Posters or Full Summary long images.</p></article>
+          <article class="feature-card"><span class="card-tag">Long-Term Trends</span><h3>Body Profile, Units &amp; Offline Backup</h3><p>Follow weekly, monthly, yearly, and all-time trends across workouts, sleep, VO₂ max, weight, body fat, lean mass, BMI, and manual logs—with auto BMR, 5 HR zones, Metric/Imperial units, and offline JSON backup.</p></article>
+          <article class="feature-card"><span class="card-tag">10 Free Looks · 6 Widgets</span><h3>10-Tier Lark &amp; Native Widgets</h3><p>All 10 Lark looks and 7 sport scenes are free forever—pick a fixed look, turn on smooth 7-day median body-fat evolution (±0.2% hysteresis), or switch to Simple mode. Six Home and Lock Screen widgets include one-tap Privacy Mode.</p></article>
+          <article class="feature-card is-pro"><span class="card-tag">Free Core · Optional MoveLark Pro</span><h3>Generous Free Tier, Fair Pro</h3><p>Core companionship, all 10 Lark looks, 3 themes, Simple mode, 6 widgets, Health reading, and offline backup stay free forever. Optional MoveLark Pro ($19.99/yr with 7-day trial, or $49.99 Lifetime, Family Sharing enabled) unlocks period comparisons and 4 extended themes.</p></article>
         </div>
       </div>
     </section>
@@ -124,18 +90,9 @@
     <section class="section" style="padding-top:12px;">
       <div class="wrap">
         <div class="portal-grid">
-          <a class="portal-card" data-nav-page="privacy.html" href="privacy.html?lang=en">
-            <h3>Privacy Policy →</h3>
-            <p>100% on-device privacy. Read-only Apple Health access, zero accounts, zero servers, zero ads, and zero tracking.</p>
-          </a>
-          <a class="portal-card" data-nav-page="terms.html" href="terms.html?lang=en">
-            <h3>Terms of Use →</h3>
-            <p>Free core promise, MoveLark Pro annual &amp; lifetime details, Apple Standard EULA, and wellness disclaimer.</p>
-          </a>
-          <a class="portal-card" data-nav-page="support.html" href="support.html?lang=en">
-            <h3>Support &amp; FAQ →</h3>
-            <p>Guides for Apple Health sync, 6 native widgets, offline JSON backup, subscription management, and direct email support.</p>
-          </a>
+          <a class="portal-card" data-nav-page="privacy.html" href="privacy.html?lang=en"><h3>Privacy Policy →</h3><p>100% on-device privacy. Read-only Apple Health access, zero accounts, zero servers, zero ads, and zero tracking.</p></a>
+          <a class="portal-card" data-nav-page="terms.html" href="terms.html?lang=en"><h3>Terms of Use →</h3><p>Free core promise, MoveLark Pro annual &amp; lifetime details, Apple Standard EULA, and wellness disclaimer.</p></a>
+          <a class="portal-card" data-nav-page="support.html" href="support.html?lang=en"><h3>Support &amp; FAQ →</h3><p>Guides for Apple Health sync, 6 native widgets, offline JSON backup, subscription management, and direct email support.</p></a>
         </div>
       </div>
     </section>
@@ -165,18 +122,10 @@
     <section class="gallery-section" aria-label="应用实屏展示">
       <div class="wrap">
         <div class="gallery-grid">
-          <figure class="shot-card">
-            <img src="assets/shot-zh-01.jpg" alt="MoveLark 今日页：今日身体状态、HRV 与小云雀陪伴" width="540" height="1174" loading="eager">
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/shot-zh-02.jpg" alt="MoveLark 睡眠详情页：4 层分期阶梯时间轴与小云雀枕边复盘" width="540" height="1174" loading="eager">
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/shot-zh-03.jpg" alt="MoveLark 运动详情页：力量做组冲高复盘与 5 色心率区间曲线" width="540" height="1174" loading="lazy">
-          </figure>
-          <figure class="shot-card">
-            <img src="assets/shot-zh-06.jpg" alt="MoveLark 我的页：极简原生个人基线、运动手记与纯本地隐私设置" width="540" height="1174" loading="lazy">
-          </figure>
+          <figure class="shot-card"><img src="assets/shot-zh-01.jpg" alt="MoveLark 今日页：今日身体状态、HRV 与小云雀陪伴" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-zh-02.jpg" alt="MoveLark 睡眠详情页：4 层分期阶梯时间轴与小云雀枕边复盘" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-zh-03.jpg" alt="MoveLark 运动详情页：力量做组冲高复盘与 5 色心率区间曲线" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-zh-06.jpg" alt="MoveLark 我的页：极简原生个人基线、运动手记与纯本地隐私设置" width="540" height="1174" loading="lazy"></figure>
         </div>
       </div>
     </section>
@@ -188,41 +137,12 @@
           <p>每一屏只回答你当下最关心的问题，未记录的选填项自动隐藏——不连胜施压，不打分，也不制造焦虑。</p>
         </div>
         <div class="grid-3">
-          <article class="feature-card">
-            <span class="card-tag">今日身体状态</span>
-            <h3>个人 HRV 与静息心率基线</h3>
-            <p>对照你自己的 28 天个人基线（满 3 天初步参考、满 14 天更稳定），清晰呈现状态充沛、状态平稳、略显疲惫或建议休整四档节奏与运动强度建议。</p>
-          </article>
-
-          <article class="feature-card is-sleep">
-            <span class="card-tag">睡眠分期详情</span>
-            <h3>4 层阶梯时间轴与枕边复盘</h3>
-            <p>可触控查看深睡、核心、REM 与清醒 4 层分期阶梯时间轴、睡眠效率或连贯度，联动昨夜 HRV 与静息心率，并在周/月/年视野对照 7 小时参考线看清作息规律。</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="card-tag">86 种运动 · 海报工坊</span>
-            <h3>6 大原型复盘与 5 色心率曲线</h3>
-            <p>支持力量训练做组冲高识别、游泳泳姿与 SWOLF 分段、跑骑配速横条与 1 分钟心率恢复，内置精简海报、透明水印贴纸与完整长图高清导出。</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="card-tag">多维长期趋势</span>
-            <h3>身体档案、公英制与离线备份</h3>
-            <p>跨周、月、年与全部时间回看运动、睡眠、最大摄氧量、体重、体脂、去脂体重、BMI 与手工围度记录，自动估算基础代谢与 5 区心率，支持离线 JSON 备份与恢复。</p>
-          </article>
-
-          <article class="feature-card">
-            <span class="card-tag">10 阶云雀 · 6 款小组件</span>
-            <h3>全 10 态免费与桌面隐私小组件</h3>
-            <p>全部 10 阶云雀形态与 7 大运动场景永久免费，可固定造型或开启 7 日中位数体脂联动（±0.2% 防抖），随时切清爽版。6 款桌面与锁屏小组件绝不显示体脂围度，支持一键隐私遮蔽。</p>
-          </article>
-
-          <article class="feature-card is-pro">
-            <span class="card-tag">基础永久免费 · 可选 Pro</span>
-            <h3>慷慨免费核心，透明会员权益</h3>
-            <p>基础陪伴、10 阶云雀、3 套基础主题、清爽版、健康只读、6 款小组件与离线备份永久免费。可选 MoveLark Pro（年订 $19.99 含 7 天免费试用，或 $49.99 终身买断，支持家人共享）解锁周/月周期对比与 4 套扩展主题。</p>
-          </article>
+          <article class="feature-card"><span class="card-tag">今日身体状态</span><h3>个人 HRV 与静息心率基线</h3><p>对照你自己的 28 天个人基线（满 3 天初步参考、满 14 天更稳定），清晰呈现状态充沛、状态平稳、略显疲惫或建议休整四档节奏与运动强度建议。</p></article>
+          <article class="feature-card is-sleep"><span class="card-tag">睡眠分期详情</span><h3>4 层阶梯时间轴与枕边复盘</h3><p>可触控查看深睡、核心、REM 与清醒 4 层分期阶梯时间轴、睡眠效率或连贯度，联动昨夜 HRV 与静息心率，并在周/月/年视野对照 7 小时参考线看清作息规律。</p></article>
+          <article class="feature-card"><span class="card-tag">86 种运动 · 海报工坊</span><h3>6 大原型复盘与 5 色心率曲线</h3><p>支持力量训练做组冲高识别、游泳泳姿与 SWOLF 分段、跑骑配速横条与 1 分钟心率恢复，内置精简海报、透明水印贴纸与完整长图高清导出。</p></article>
+          <article class="feature-card"><span class="card-tag">多维长期趋势</span><h3>身体档案、公英制与离线备份</h3><p>跨周、月、年与全部时间回看运动、睡眠、最大摄氧量、体重、体脂、去脂体重、BMI 与手工围度记录，自动估算基础代谢与 5 区心率，支持离线 JSON 备份与恢复。</p></article>
+          <article class="feature-card"><span class="card-tag">10 阶云雀 · 6 款小组件</span><h3>全 10 态免费与桌面隐私小组件</h3><p>全部 10 阶云雀形态与 7 大运动场景永久免费，可固定造型或开启 7 日中位数体脂联动（±0.2% 防抖），随时切清爽版。6 款桌面与锁屏小组件绝不显示体脂围度，支持一键隐私遮蔽。</p></article>
+          <article class="feature-card is-pro"><span class="card-tag">基础永久免费 · 可选 Pro</span><h3>慷慨免费核心，透明会员权益</h3><p>基础陪伴、10 阶云雀、3 套基础主题、清爽版、健康只读、6 款小组件与离线备份永久免费。可选 MoveLark Pro（年订 $19.99 含 7 天免费试用，或 $49.99 终身买断，支持家人共享）解锁周/月周期对比与 4 套扩展主题。</p></article>
         </div>
       </div>
     </section>
@@ -230,18 +150,189 @@
     <section class="section" style="padding-top:12px;">
       <div class="wrap">
         <div class="portal-grid">
-          <a class="portal-card" data-nav-page="privacy.html" href="privacy.html?lang=zh-Hans">
-            <h3>隐私政策 →</h3>
-            <p>苹果健康只读不出手机，无账号、无自有服务器、零广告与零跨应用追踪。</p>
-          </a>
-          <a class="portal-card" data-nav-page="terms.html" href="terms.html?lang=zh-Hans">
-            <h3>使用条款 →</h3>
-            <p>永久免费说明、MoveLark Pro 年订与终身买断条款、Apple 标准 EULA 与非医疗免责声明。</p>
-          </a>
-          <a class="portal-card" data-nav-page="support.html" href="support.html?lang=zh-Hans">
-            <h3>技术支持与常见问题 →</h3>
-            <p>苹果健康同步排查、6 款小组件添加、离线 JSON 换机恢复、订阅管理与官方联系邮箱。</p>
-          </a>
+          <a class="portal-card" data-nav-page="privacy.html" href="privacy.html?lang=zh-Hans"><h3>隐私政策 →</h3><p>苹果健康只读不出手机，无账号、无自有服务器、零广告与零跨应用追踪。</p></a>
+          <a class="portal-card" data-nav-page="terms.html" href="terms.html?lang=zh-Hans"><h3>使用条款 →</h3><p>永久免费说明、MoveLark Pro 年订与终身买断条款、Apple 标准 EULA 与非医疗免责声明。</p></a>
+          <a class="portal-card" data-nav-page="support.html" href="support.html?lang=zh-Hans"><h3>技术支持与常见问题 →</h3><p>苹果健康同步排查、6 款小组件添加、离线 JSON 换机恢复、订阅管理与官方联系邮箱。</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 繁體中文 ==================== -->
+  <main data-lang-panel="zh-Hant">
+    <section class="hero">
+      <div class="wrap">
+        <img class="hero-icon" src="assets/app-icon.png" alt="MoveLark 圖示" width="84" height="84">
+        <div><span class="eyebrow">支援 iOS 17+ · 蘋果健康唯讀 · 100% 純本機運作</span></div>
+        <h1>安靜讀懂你的運動、睡眠與今日狀態</h1>
+        <p class="hero-lead">結合個人 HRV 今日狀態、4 層睡眠分期時間軸與 86 種運動專項復盤，由一隻不催促、不評判的小雲雀靜靜相伴——也可一鍵切換為純淨清爽版。無廣告、免登入，所有資料僅留在你的 iPhone。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">前往 App Store 下載</a>
+          <a class="btn btn-secondary" data-nav-page="privacy.html" href="privacy.html?lang=zh-Hant">查看隱私權政策</a>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-item"><span class="trust-dot"></span>無須註冊登入</span>
+          <span class="trust-item"><span class="trust-dot"></span>零廣告與零追蹤</span>
+          <span class="trust-item"><span class="trust-dot"></span>蘋果健康唯讀不回寫</span>
+          <span class="trust-item"><span class="trust-dot"></span>離線 JSON 備份還原</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-label="應用實屏展示">
+      <div class="wrap">
+        <div class="gallery-grid">
+          <figure class="shot-card"><img src="assets/shot-zh-hant-01.jpg" alt="MoveLark 今日頁：今日身體狀態、HRV 與小雲雀陪伴" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-zh-hant-02.jpg" alt="MoveLark 睡眠詳情頁：4 層分期階梯時間軸與小雲雀枕邊復盤" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-zh-hant-03.jpg" alt="MoveLark 運動詳情頁：重訓做組衝高復盤與 5 色心率區間曲線" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-zh-hant-06.jpg" alt="MoveLark 我的頁：極簡原生個人基線、運動手記與本機隱私設定" width="540" height="1174" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>為真實訓練與坦然休息而設計</h2>
+          <p>每一屏只回答你當下最關心的事，未紀錄的選填項自動隱藏——不連勝施壓，不打分，也不製造焦慮。</p>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card"><span class="card-tag">今日身體狀態</span><h3>個人 HRV 與靜息心率基線</h3><p>對照你自己的 28 天個人基線（滿 3 天初步參考、滿 14 天更穩定），清晰呈現狀態充沛、狀態平穩、略顯疲憊或建議休整四檔節奏與建議運動強度。</p></article>
+          <article class="feature-card is-sleep"><span class="card-tag">睡眠分期詳情</span><h3>4 層階梯時間軸與枕邊復盤</h3><p>可觸控滑動檢視深睡、核心、REM 與清醒 4 層分期時間軸、睡眠效率或連貫度，直達昨夜 HRV 與靜息心率聯動，並在週/月/年視野對照 7 小時參考線。</p></article>
+          <article class="feature-card"><span class="card-tag">86 種運動 · 分享工坊</span><h3>6 大原型復盤與 5 色心率曲線</h3><p>支援重量訓練做組衝高辨識、游泳泳姿與 SWOLF 分段、跑騎配速橫條與 1 分鐘心率恢復，內建精簡海報、透明浮水印貼紙與完整長圖高畫質匯出。</p></article>
+          <article class="feature-card"><span class="card-tag">多維長期趨勢</span><h3>身體檔案、公英制與離線備份</h3><p>跨週、月、年與全部時間回看運動、睡眠、最大攝氧量、體重、體脂率、去脂體重、BMI 及手動圍度紀錄，自動估算基礎代謝與 5 區心率，支援離線 JSON 備份還原。</p></article>
+          <article class="feature-card"><span class="card-tag">10 階雲雀 · 6 款小工具</span><h3>全 10 態免費與桌面隱私小工具</h3><p>全部 10 階雲雀形態與 7 大運動場景永久免費，可固定造型或開啟 7 日中位數體脂聯動（±0.2% 防抖），隨時切換清爽版。6 款桌面與鎖定畫面小工具絕不顯示體脂與圍度，並支援一鍵隱私模式。</p></article>
+          <article class="feature-card is-pro"><span class="card-tag">基礎永久免費 · 可選 Pro</span><h3>大方免費核心，透明會員權益</h3><p>基礎陪伴、10 階雲雀、3 套基礎主題、清爽版、健康唯讀、6 款小工具與離線備份永久免費。可選 MoveLark Pro（年訂 $19.99 含 7 天免費試用，或 $49.99 終身買斷，支援家人共享）解鎖週/月週期對比與 4 套擴展主題。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:12px;">
+      <div class="wrap">
+        <div class="portal-grid">
+          <a class="portal-card" data-nav-page="privacy.html" href="privacy.html?lang=zh-Hant"><h3>隱私權政策 →</h3><p>蘋果健康唯讀不出手機，無帳號、無自有伺服器、零廣告與零跨應用追蹤。</p></a>
+          <a class="portal-card" data-nav-page="terms.html" href="terms.html?lang=zh-Hant"><h3>使用條款 →</h3><p>永久免費承諾、MoveLark Pro 年訂與終身買斷條款、Apple 標準 EULA 與非醫療免責聲明。</p></a>
+          <a class="portal-card" data-nav-page="support.html" href="support.html?lang=zh-Hant"><h3>技術支援與常見問題 →</h3><p>蘋果健康同步排查、6 款小工具加入方式、離線 JSON 換機還原、訂閱管理與官方聯絡信箱。</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 日本語 ==================== -->
+  <main data-lang-panel="ja">
+    <section class="hero">
+      <div class="wrap">
+        <img class="hero-icon" src="assets/app-icon.png" alt="MoveLark アプリアイコン" width="84" height="84">
+        <div><span class="eyebrow">iOS 17+ · ヘルスケア読み取り専用 · 端末内完結</span></div>
+        <h1>運動・睡眠・今日の体調を、<br>静かに見守る。</h1>
+        <p class="hero-lead">個人の HRV 体調コンディション、4 層睡眠ステージタイムライン、86 種目の運動振り返りを、やさしい小鳥の相棒「ヒバリ」と一緒に——装飾のないシンプルモードにもいつでも切り替え可能。広告ゼロ・アカウント不要・データはすべて iPhone の中だけで守られます。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store でダウンロード</a>
+          <a class="btn btn-secondary" data-nav-page="privacy.html" href="privacy.html?lang=ja">プライバシーポリシー</a>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-item"><span class="trust-dot"></span>アカウント登録不要</span>
+          <span class="trust-item"><span class="trust-dot"></span>広告・追跡ゼロ</span>
+          <span class="trust-item"><span class="trust-dot"></span>ヘルスケア読み取り専用</span>
+          <span class="trust-item"><span class="trust-dot"></span>オフライン JSON バックアップ</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-label="アプリのスクリーンショット">
+      <div class="wrap">
+        <div class="gallery-grid">
+          <figure class="shot-card"><img src="assets/shot-ja-01.jpg" alt="MoveLark 今日の画面：HRV体調コンディションとヒバリ" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-ja-02.jpg" alt="MoveLark 睡眠詳細画面：4層睡眠ステージタイムラインと朝の振り返り" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-ja-03.jpg" alt="MoveLark 運動詳細画面：筋トレセット心拍ピーク検出と5色心拍ゾーン" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-ja-06.jpg" alt="MoveLark マイ画面：身体ベースライン、運動メモ、端末内プライバシー設定" width="540" height="1174" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>本気のトレーニングも、安心できる休養も</h2>
+          <p>いま知りたい情報だけをすっきり表示し、記録のない項目は自動で非表示にします。連続記録のプレッシャーも評価もありません。</p>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card"><span class="card-tag">今日の体調</span><h3>個人の HRV・安静時心拍数ベースライン</h3><p>ご自身の過去 28 日間の履歴（3 日から初期目安、14 日以上でさらに安定）と比較し、絶好調・安定・やや疲れ気味・休養日の 4 段階とおすすめ強度をやさしく提案します。</p></article>
+          <article class="feature-card is-sleep"><span class="card-tag">睡眠ステージ</span><h3>4 層タイムラインと朝の振り返り</h3><p>深い睡眠・コア・レム・覚醒の 4 層ステージをタッチして確認でき、睡眠効率や連続性、昨夜の HRV 連携、7 時間目安ライン付きの長期リズムまで一目で把握できます。</p></article>
+          <article class="feature-card"><span class="card-tag">86 種目 · シェアスタジオ</span><h3>種目別振り返りと 5 色心拍ゾーン</h3><p>筋トレのセット心拍ピーク自動検出、水泳の泳法割合と SWOLF ラップ、ラン・バイクのペースバーと 1 分間心拍回復に対応。ポスターや詳細ロング画像も書き出せます。</p></article>
+          <article class="feature-card"><span class="card-tag">長期トレンド</span><h3>身体プロフィール・単位切替・バックアップ</h3><p>週・月・年・全期間で運動・睡眠・VO₂ max・体重・体脂肪率・除脂肪体重・BMI・ボディサイズを追跡。推定 BMR と 5 心拍ゾーンの自動算出、メートル法／ヤード・ポンド法切替、オフライン JSON バックアップに対応します。</p></article>
+          <article class="feature-card"><span class="card-tag">全 10 段階無料 · 6 ウィジェット</span><h3>10 段階のヒバリとネイティブウィジェット</h3><p>10 段階のヒバリと 7 種のスポーツ姿はすべて永久無料。固定表示も、7 日中央値（±0.2% 防振）での体脂肪連動も可能です。6 種のウィジェットは体脂肪を表示せず、プライバシーモードで全数値を隠せます。</p></article>
+          <article class="feature-card is-pro"><span class="card-tag">基本永久無料 · 任意の Pro</span><h3>充実した無料版、明快な Pro</h3><p>相棒機能、全 10 段階のヒバリ、基本 3 テーマ、シンプルモード、ヘルスケア読み取り、6 種のウィジェット、オフラインバックアップは永久無料。MoveLark Pro（年額 $19.99・7 日間無料体験付き、または $49.99 買い切り、ファミリー共有対応）で期間比較と拡張 4 テーマを解放できます。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:12px;">
+      <div class="wrap">
+        <div class="portal-grid">
+          <a class="portal-card" data-nav-page="privacy.html" href="privacy.html?lang=ja"><h3>プライバシーポリシー →</h3><p>ヘルスケアは読み取り専用・端末内完結。アカウント不要、外部サーバーなし、広告・トラッキングゼロ。</p></a>
+          <a class="portal-card" data-nav-page="terms.html" href="terms.html?lang=ja"><h3>利用規約 →</h3><p>永久無料の約束、MoveLark Pro 年間プラン・買い切り詳細、Apple 標準 EULA、医療免責事項。</p></a>
+          <a class="portal-card" data-nav-page="support.html" href="support.html?lang=ja"><h3>サポート・よくある質問 →</h3><p>ヘルスケア連携、6 種のウィジェット追加、オフライン JSON バックアップ、サブスクリプション管理とメール窓口。</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 한국어 ==================== -->
+  <main data-lang-panel="ko">
+    <section class="hero">
+      <div class="wrap">
+        <img class="hero-icon" src="assets/app-icon.png" alt="MoveLark 앱 아이콘" width="84" height="84">
+        <div><span class="eyebrow">iOS 17+ · Apple 건강 읽기 전용 · 기기 내 보관</span></div>
+        <h1>운동, 수면, 오늘의 컨디션을<br>차분하게 이해해요.</h1>
+        <p class="hero-lead">개인 HRV 컨디션 가이드, 4단계 수면 타임라인, 86종 운동 맞춤 분석을 따뜻한 종달새 동반자와 함께 만나보세요. 원할 때는 데이터만 깔끔한 심플 모드로 전환할 수 있어요. 광고 없음, 로그인 불필요, 모든 데이터는 내 iPhone 안에만 머물러요.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store에서 다운로드</a>
+          <a class="btn btn-secondary" data-nav-page="privacy.html" href="privacy.html?lang=ko">개인정보 처리방침</a>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-item"><span class="trust-dot"></span>회원가입 불필요</span>
+          <span class="trust-item"><span class="trust-dot"></span>광고 및 추적 제로</span>
+          <span class="trust-item"><span class="trust-dot"></span>Apple 건강 읽기 전용</span>
+          <span class="trust-item"><span class="trust-dot"></span>오프라인 JSON 백업</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" aria-label="앱 스크린샷">
+      <div class="wrap">
+        <div class="gallery-grid">
+          <figure class="shot-card"><img src="assets/shot-ko-01.jpg" alt="MoveLark 오늘 화면: HRV 컨디션과 종달새 동반자" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-ko-02.jpg" alt="MoveLark 수면 상세 화면: 4단계 수면 타임라인과 아침 리캡" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-ko-03.jpg" alt="MoveLark 운동 상세 화면: 근력 세트 피크 감지와 5색 심박 구간" width="540" height="1174" loading="lazy"></figure>
+          <figure class="shot-card"><img src="assets/shot-ko-06.jpg" alt="MoveLark 내 정보 화면: 개인 신체 기준선, 운동 메모, 기기 내 프라이버시" width="540" height="1174" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>진지한 운동도, 편안한 휴식도 있는 그대로</h2>
+          <p>지금 궁금한 정보만 명료하게 보여주고, 기록하지 않은 항목은 자동으로 숨겨요. 연속 기록 압박도, 점수도 없어요.</p>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card"><span class="card-tag">오늘의 컨디션</span><h3>개인 HRV · 안정 시 심박수 기준선</h3><p>나만의 최근 28일 기준선(3일 기록 시 초기 참고, 14일 이상 시 더 안정적)과 비교해 활력 충만, 안정적, 약간 피곤함, 휴식 권장 4단계와 알맞은 운동 강도를 안내해요.</p></article>
+          <article class="feature-card is-sleep"><span class="card-tag">수면 단계 상세</span><h3>4단계 타임라인과 아침 리캡</h3><p>깊은 수면, 코어, REM, 깨어 있음 4단계 타임라인을 터치로 탐색하고, 수면 효율 또는 연속성, 밤사이 HRV 연결, 7시간 기준선 기반 장기 수면 규칙성까지 한눈에 확인해요.</p></article>
+          <article class="feature-card"><span class="card-tag">86종 운동 · 공유 스튜디오</span><h3>맞춤 운동 분석과 5색 심박 구간</h3><p>근력 운동 세트별 심박 피크 자동 감지, 수영 영법·SWOLF 구간, 러닝·사이클 페이스 바와 1분 심박 회복을 지원하며 포스터와 전체 요약 롱 이미지를 저장할 수 있어요.</p></article>
+          <article class="feature-card"><span class="card-tag">장기 추세</span><h3>신체 프로필, 단위 전환 및 오프라인 백업</h3><p>주·월·년·전체 기간으로 운동, 수면, VO₂ max, 체중, 체지방률, 제지방량, BMI, 수동 둘레 기록을 추적하고, 자동 BMR·5단계 심박 구간, 미터법/야드파운드법 전환과 오프라인 JSON 백업을 제공해요.</p></article>
+          <article class="feature-card"><span class="card-tag">10단계 무료 · 6종 위젯</span><h3>10단계 종달새와 네이티브 위젯</h3><p>10단계 종달새와 7가지 스포츠 장면이 평생 무료예요. 원하는 모습을 고정하거나 7일 중앙값(±0.2% 완충) 기반 체지방 연동을 켤 수 있어요. 6종 위젯은 체지방을 표시하지 않으며 프라이버시 모드로 모든 숫자를 숨길 수 있어요.</p></article>
+          <article class="feature-card is-pro"><span class="card-tag">기본 평생 무료 · 선택형 Pro</span><h3>넉넉한 무료 핵심, 투명한 Pro</h3><p>기본 동반자, 10단계 종달새, 기본 테마 3종, 심플 모드, 건강 읽기, 위젯 6종, 오프라인 백업은 평생 무료예요. 선택형 MoveLark Pro(7일 무료 체험 포함 연 $19.99 또는 $49.99 평생 이용권, 가족 공유 지원)로 기간 비교와 확장 테마 4종을 열 수 있어요.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:12px;">
+      <div class="wrap">
+        <div class="portal-grid">
+          <a class="portal-card" data-nav-page="privacy.html" href="privacy.html?lang=ko"><h3>개인정보 처리방침 →</h3><p>Apple 건강 읽기 전용 및 기기 내 보관. 회원가입 없음, 외부 서버 없음, 광고 및 추적 제로.</p></a>
+          <a class="portal-card" data-nav-page="terms.html" href="terms.html?lang=ko"><h3>이용약관 →</h3><p>평생 무료 약속, MoveLark Pro 연간 구독 및 평생 이용권 안내, Apple 표준 EULA, 비의료 고지.</p></a>
+          <a class="portal-card" data-nav-page="support.html" href="support.html?lang=ko"><h3>고객지원 및 FAQ →</h3><p>Apple 건강 연동, 6종 위젯 추가, 오프라인 JSON 백업·복원, 구독 관리 및 이메일 지원 안내.</p></a>
         </div>
       </div>
     </section>
@@ -251,9 +342,9 @@
     <div class="wrap footer-inner">
       <span>© 2026 MoveLark · Yuanhao Wu · <a href="mailto:movelark@icloud.com">movelark@icloud.com</a></span>
       <div class="footer-links">
-        <a data-nav-page="privacy.html" data-label-en="Privacy Policy" data-label-zh="隐私政策" href="privacy.html">Privacy Policy</a>
-        <a data-nav-page="terms.html" data-label-en="Terms of Use" data-label-zh="使用条款" href="terms.html">Terms of Use</a>
-        <a data-nav-page="support.html" data-label-en="Support &amp; FAQ" data-label-zh="技术支持" href="support.html">Support &amp; FAQ</a>
+        <a data-nav-page="privacy.html" data-l-en="Privacy Policy" data-l-zh-hans="隐私政策" data-l-zh-hant="隱私權政策" data-l-ja="プライバシーポリシー" data-l-ko="개인정보 처리방침" href="privacy.html">Privacy Policy</a>
+        <a data-nav-page="terms.html" data-l-en="Terms of Use" data-l-zh-hans="使用条款" data-l-zh-hant="使用條款" data-l-ja="利用規約" data-l-ko="이용약관" href="terms.html">Terms of Use</a>
+        <a data-nav-page="support.html" data-l-en="Support &amp; FAQ" data-l-zh-hans="技术支持" data-l-zh-hant="技術支援" data-l-ja="サポート" data-l-ko="고객지원" href="support.html">Support &amp; FAQ</a>
         <a href="https://apps.apple.com/app/id6849797614" rel="noopener noreferrer">App Store</a>
       </div>
     </div>
@@ -263,12 +354,30 @@
     (function () {
       var titles = {
         "en": "MoveLark — Fitness, Sleep & Daily Readiness Companion",
-        "zh-Hans": "MoveLark — 安静看懂你的运动、睡眠与今日状态"
+        "zh-Hans": "MoveLark — 安静看懂你的运动、睡眠与今日状态",
+        "zh-Hant": "MoveLark — 安靜讀懂你的運動、睡眠與今日狀態",
+        "ja": "MoveLark — 運動・睡眠・今日の体調を、静かに見守る",
+        "ko": "MoveLark — 운동, 수면, 오늘의 컨디션을 차분하게 이해해요"
+      };
+      var labelAttrs = {
+        "en": "data-l-en",
+        "zh-Hans": "data-l-zh-hans",
+        "zh-Hant": "data-l-zh-hant",
+        "ja": "data-l-ja",
+        "ko": "data-l-ko"
       };
       function matchLocale(raw) {
         if (!raw) return null;
         var s = String(raw).trim().replace(/_/g, "-").toLowerCase();
-        if (s.indexOf("zh") === 0 || s === "hans") return "zh-Hans";
+        if (s === "zh-hans" || s === "hans") return "zh-Hans";
+        if (s === "zh-hant" || s === "hant") return "zh-Hant";
+        if (s.indexOf("zh") === 0) {
+          var p = s.split("-");
+          if (s.indexOf("hant") !== -1 || p.indexOf("tw") !== -1 || p.indexOf("hk") !== -1 || p.indexOf("mo") !== -1) return "zh-Hant";
+          return "zh-Hans";
+        }
+        if (s.indexOf("ja") === 0) return "ja";
+        if (s.indexOf("ko") === 0) return "ko";
         if (s.indexOf("en") === 0) return "en";
         return null;
       }
@@ -278,7 +387,11 @@
           if (q) return q;
         } catch (e) {}
         var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
-        return matchLocale(list[0]) || "en";
+        for (var i = 0; i < list.length; i++) {
+          var m = matchLocale(list[i]);
+          if (m) return m;
+        }
+        return "en";
       }
       function applyLang(lang, updateUrl) {
         var target = titles[lang] ? lang : "en";
@@ -293,10 +406,11 @@
           btns[j].setAttribute("aria-pressed", btns[j].getAttribute("data-set-lang") === target ? "true" : "false");
         }
         var links = document.querySelectorAll("[data-nav-page]");
+        var attr = labelAttrs[target];
         for (var m = 0; m < links.length; m++) {
           var page = links[m].getAttribute("data-nav-page");
           links[m].setAttribute("href", page + "?lang=" + encodeURIComponent(target));
-          var lbl = target === "zh-Hans" ? links[m].getAttribute("data-label-zh") : links[m].getAttribute("data-label-en");
+          var lbl = links[m].getAttribute(attr);
           if (lbl) links[m].textContent = lbl;
         }
         if (updateUrl && window.history && window.history.replaceState) {
