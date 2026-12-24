@@ -399,6 +399,178 @@ code {
   gap: 16px;
 }
 
+/* v1.1.0 Watch & MiaoMiao Showcase */
+.showcase-duo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.showcase-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: 26px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.showcase-card.is-watch {
+  background: linear-gradient(150deg, #102620 0%, #071310 100%);
+  color: #f4faf7;
+  border-color: rgba(92, 214, 169, 0.22);
+}
+
+.showcase-card.is-watch .card-tag {
+  background: rgba(92, 214, 169, 0.16);
+  color: #7ce2bc;
+}
+
+.showcase-card.is-watch p {
+  color: #b7ccc3;
+}
+
+.showcase-card.is-miao {
+  background: linear-gradient(155deg, #dcebff 0%, #f5f9ff 62%, #ffffff 100%);
+  border-color: rgba(46, 98, 166, 0.20);
+}
+
+.showcase-card.is-miao .card-tag {
+  background: rgba(46, 98, 166, 0.12);
+  color: #245391;
+}
+
+@media (prefers-color-scheme: dark) {
+  .showcase-card.is-miao {
+    background: linear-gradient(155deg, #142a4a 0%, #0f1d34 100%);
+    border-color: rgba(122, 182, 249, 0.24);
+  }
+  .showcase-card.is-miao .card-tag {
+    background: rgba(122, 182, 249, 0.16);
+    color: #9cc9ff;
+  }
+}
+
+.showcase-copy h3 {
+  margin: 0 0 8px;
+  font-size: 1.24rem;
+  line-height: 1.3;
+  letter-spacing: -0.018em;
+}
+
+.showcase-copy p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--quiet);
+  line-height: 1.64;
+}
+
+.watch-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: center;
+}
+
+.watch-frame {
+  margin: 0;
+  padding: 6px;
+  border-radius: 26px;
+  background: #000000;
+  border: 2px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+}
+
+.watch-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  aspect-ratio: 416 / 496;
+  object-fit: cover;
+}
+
+.miao-visuals {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.miao-shot {
+  margin: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(46, 98, 166, 0.16);
+  box-shadow: var(--shadow-sm);
+  background: var(--surface);
+}
+
+.miao-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.miao-side {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.miao-wall {
+  margin: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(46, 98, 166, 0.22);
+  box-shadow: var(--shadow-sm);
+  background: #030a14;
+  flex: 1 1 auto;
+}
+
+.miao-wall img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.icon-pair-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(46, 98, 166, 0.16);
+}
+
+@media (prefers-color-scheme: dark) {
+  .icon-pair-pill {
+    background: rgba(15, 39, 68, 0.78);
+    border-color: rgba(122, 182, 249, 0.22);
+  }
+}
+
+.icon-pair-pill img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
+.icon-pair-pill span {
+  font-size: 0.8rem;
+  font-weight: 640;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
 .feature-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -666,6 +838,7 @@ code {
 }
 
 @media (max-width: 960px) {
+  .showcase-duo { grid-template-columns: 1fr; }
   .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .portal-grid { grid-template-columns: 1fr; }
   .brand { order: 1; }
