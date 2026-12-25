@@ -399,7 +399,7 @@ code {
   gap: 16px;
 }
 
-/* v1.1.0 Watch & MiaoMiao Showcase */
+/* v1.2.0 Watch, MiaoMiao & MaiMai Showcase */
 .showcase-duo {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -419,6 +419,7 @@ code {
 }
 
 .showcase-card.is-watch {
+  grid-column: 1 / -1;
   background: linear-gradient(150deg, #102620 0%, #071310 100%);
   color: #f4faf7;
   border-color: rgba(92, 214, 169, 0.22);
@@ -443,6 +444,29 @@ code {
   color: #245391;
 }
 
+.showcase-card.is-mai {
+  background: linear-gradient(155deg, #fce8d5 0%, #fff9f4 62%, #ffffff 100%);
+  border-color: rgba(196, 83, 44, 0.22);
+}
+
+.showcase-card.is-mai .card-tag {
+  background: rgba(196, 83, 44, 0.12);
+  color: #a3401e;
+}
+
+.showcase-card.is-mai .miao-shot {
+  border-color: rgba(196, 83, 44, 0.18);
+}
+
+.showcase-card.is-mai .miao-wall {
+  border-color: rgba(196, 83, 44, 0.24);
+  background: #0d0604;
+}
+
+.showcase-card.is-mai .icon-pair-pill {
+  border-color: rgba(196, 83, 44, 0.18);
+}
+
 @media (prefers-color-scheme: dark) {
   .showcase-card.is-miao {
     background: linear-gradient(155deg, #142a4a 0%, #0f1d34 100%);
@@ -451,6 +475,18 @@ code {
   .showcase-card.is-miao .card-tag {
     background: rgba(122, 182, 249, 0.16);
     color: #9cc9ff;
+  }
+  .showcase-card.is-mai {
+    background: linear-gradient(155deg, #381c10 0%, #170a05 100%);
+    border-color: rgba(245, 158, 108, 0.26);
+  }
+  .showcase-card.is-mai .card-tag {
+    background: rgba(245, 158, 108, 0.16);
+    color: #ffb58a;
+  }
+  .showcase-card.is-mai .icon-pair-pill {
+    background: rgba(56, 28, 16, 0.78);
+    border-color: rgba(245, 158, 108, 0.24);
   }
 }
 
@@ -472,6 +508,13 @@ code {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
+  align-items: center;
+}
+
+.watch-quad {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
   align-items: center;
 }
 
@@ -849,6 +892,7 @@ code {
 
 @media (max-width: 720px) {
   .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .watch-quad { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .grid-3 { grid-template-columns: 1fr; }
   .hero { padding: 38px 0 28px; }
   .brand { order: 1; }
